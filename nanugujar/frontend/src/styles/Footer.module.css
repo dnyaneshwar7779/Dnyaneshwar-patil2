@@ -1,0 +1,93 @@
+.footer {
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border-solid);
+  padding: 4rem 2rem 2rem;
+  margin-top: 5rem;
+}
+
+.footerContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 3rem;
+  margin-bottom: 3rem;
+}
+
+.brandColumn h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.brandColumn h3 span {
+  color: var(--accent-gold);
+}
+
+.brandColumn p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  max-width: 300px;
+  line-height: 1.6;
+}
+
+.linkColumn h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--accent-gold);
+}
+
+.linkColumn ul {
+  padding: 0;
+}
+
+.linkColumn ul li {
+  margin-bottom: 0.8rem;
+}
+
+.linkColumn ul li a {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  transition: var(--transition-smooth);
+}
+
+.linkColumn ul li a:hover {
+  color: var(--text-primary);
+  padding-left: 5px;
+}
+
+.bottomBar {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-glass);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.copyright {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.ownerBadge {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.ownerName {
+  color: var(--accent-gold);
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .bottomBar {
+    flex-direction: column;
+    text-align: center;
+  }
+}

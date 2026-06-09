@@ -1,0 +1,217 @@
+.heroSection {
+  position: relative;
+  height: 100vh;
+  min-height: 800px;
+  background-image: url('https://images.unsplash.com/photo-1542314831-c6a4d14d8343?auto=format&fit=crop&q=80&w=2000');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(to bottom, rgba(10, 10, 12, 0.4) 0%, rgba(10, 10, 12, 0.8) 100%);
+}
+
+[data-theme="light"] .overlay {
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0.3) 0%, rgba(200, 200, 200, 0.5) 100%);
+}
+
+.heroContent {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 2rem;
+  margin-top: 4rem;
+}
+
+.heroContent h1 {
+  font-size: 4.5rem;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 4px 20px rgba(0,0,0,0.5);
+  color: var(--text-primary);
+}
+
+[data-theme="light"] .heroContent h1 {
+  text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.heroContent p {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  margin-bottom: 3rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.searchGlass {
+  padding: 2rem;
+  margin-top: 2rem;
+}
+
+.searchForm {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.5fr minmax(150px, 1fr);
+  gap: 1.5rem;
+  align-items: end;
+  text-align: left;
+}
+
+.inputGroup label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+  color: var(--text-secondary);
+}
+
+.inputGroup input {
+  width: 100%;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-solid);
+  border-radius: 8px;
+  color: var(--text-primary);
+  font-size: 1rem;
+}
+
+[data-theme="light"] .inputGroup input {
+  background: rgba(0, 0, 0, 0.05);
+  color: #1a1a1a;
+}
+
+[data-theme="light"] .inputGroup input::placeholder {
+  color: #888;
+}
+
+.inputGroup input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  cursor: pointer;
+}
+
+[data-theme="light"] .inputGroup input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(0);
+}
+
+.guestsCounter {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.guestsCounter input {
+  width: 50px;
+  padding: 8px;
+  text-align: center;
+}
+
+.inputGroup button {
+  width: 100%;
+  height: 48px;
+}
+
+.featuredSection {
+  padding: 6rem 5%;
+  text-align: center;
+  background: var(--bg-secondary);
+}
+
+.featuredSection h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--accent-gold);
+}
+
+@media screen and (max-width: 1024px) {
+  .searchForm {
+    grid-template-columns: 1fr 1fr;
+  }
+  .inputGroup:first-child {
+    grid-column: span 2;
+  }
+  .inputGroup:last-child {
+    grid-column: span 2;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .heroContent h1 {
+    font-size: 3rem;
+  }
+  .searchForm {
+    grid-template-columns: 1fr;
+  }
+  .inputGroup:first-child, .inputGroup:last-child {
+    grid-column: span 1;
+  }
+}
+
+.destinationGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 3rem auto 0;
+}
+
+.destCard {
+    text-align: left;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.destCard:hover {
+    transform: translateY(-10px);
+}
+
+.imageWrapper {
+    height: 250px;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+}
+
+.imageWrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.destCard:hover .imageWrapper img {
+    transform: scale(1.1);
+}
+
+.destCard h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+    color: var(--text-primary);
+}
+
+.destCard p {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.locBadge {
+    display: inline-block;
+    padding: 4px 12px;
+    background: rgba(212, 175, 55, 0.1);
+    color: var(--accent-gold);
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+}

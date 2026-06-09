@@ -1,0 +1,152 @@
+.dashboardContainer {
+  padding: 8rem 5% 4rem;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 3rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.profileCard {
+  padding: 2rem;
+  text-align: center;
+  position: sticky;
+  top: 100px;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: var(--accent-gold);
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  font-weight: 700;
+  margin: 0 auto 1.5rem;
+}
+
+.profileCard h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.profileCard p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin-bottom: 0.2rem;
+}
+
+.editForm input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-solid);
+  color: white;
+  border-radius: 6px;
+}
+
+.editBtns {
+  display: flex;
+  gap: 0.5rem;
+}
+.editBtns button {
+  flex: 1;
+}
+
+.mainContent h2 {
+  font-size: 2.2rem;
+  margin-bottom: 2rem;
+  color: var(--text-primary);
+}
+
+.bookingsList {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.bookingItem {
+  padding: 2rem;
+  border-left: 4px solid var(--accent-gold);
+}
+
+.bookingHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--border-solid);
+  padding-bottom: 1rem;
+}
+
+.hotelInfo h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.3rem;
+}
+
+.hotelInfo span {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.statusBadge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.confirmed { background: rgba(52, 199, 89, 0.15); color: #34c759; }
+.cancel_request { background: rgba(255, 149, 0, 0.15); color: #ff9500; }
+.cancelled { background: rgba(255, 59, 48, 0.15); color: #ff3b30; }
+
+.bookingBody {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.detailItem label {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.3rem;
+}
+
+.detailItem p {
+  font-weight: 500;
+}
+
+.priceHighlight {
+  color: var(--accent-gold);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.bookingActions {
+  margin-top: 2rem;
+  text-align: right;
+  border-top: 1px solid var(--border-solid);
+  padding-top: 1.5rem;
+}
+
+@media screen and (max-width: 1024px) {
+  .dashboardContainer {
+    grid-template-columns: 1fr;
+  }
+  .profileCard {
+    position: static;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .bookingBody {
+    grid-template-columns: 1fr 1fr;
+  }
+}

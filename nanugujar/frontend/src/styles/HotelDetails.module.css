@@ -1,0 +1,125 @@
+.detailsContainer {
+  min-height: 100vh;
+}
+
+.loadingScreen {
+  padding-top: 100px;
+  text-align: center;
+  min-height: 100vh;
+}
+
+.coverImage {
+  height: 60vh;
+  min-height: 400px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.coverOverlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(to top, var(--bg-primary) 0%, rgba(10, 10, 12, 0.4) 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 4rem 5%;
+}
+
+.coverOverlay h1 {
+  font-size: 3.5rem;
+  margin-bottom: 0.5rem;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.8);
+}
+
+.locationPin {
+  color: var(--accent-gold);
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.contentWrapper {
+  padding: 3rem 5%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.aboutSection {
+  padding: 3rem;
+  margin-bottom: 4rem;
+  margin-top: -80px; /* Overlap effect */
+  position: relative;
+  z-index: 10;
+}
+
+.aboutSection h2 {
+  color: var(--accent-gold);
+  margin-bottom: 1rem;
+}
+
+.aboutSection p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.sectionTitle {
+  font-size: 2.2rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--border-solid);
+  padding-bottom: 1rem;
+}
+
+.roomsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+.roomCard {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.roomHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+}
+
+.roomHeader h3 {
+  font-size: 1.8rem;
+  color: var(--text-primary);
+}
+
+.priceTag {
+  font-size: 1.5rem;
+  color: var(--accent-gold);
+  font-weight: 700;
+  text-align: right;
+}
+
+.priceTag span {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  font-weight: 400;
+  display: block;
+}
+
+.roomDetails {
+  margin-bottom: 2rem;
+  color: var(--text-secondary);
+}
+
+.availability {
+  margin-top: 0.5rem;
+  color: #ff4d4d; /* Subtle red for urgency */
+  font-weight: 500;
+}
+
+.roomCard button {
+  width: 100%;
+}
